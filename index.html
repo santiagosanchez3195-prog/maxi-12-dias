@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>MAXI | 12 días para cambiar su vida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">SERIE INTERACTIVA · EPISODIO 01</p>
+      <h1>MAXI: 12 DÍAS<br><span>PARA CAMBIAR SU VIDA</span></h1>
+      <p>Un corto cartoon vertical. Reproduce la historia, escucha la narración y graba tu video.</p>
+      <div class="controls">
+        <button id="play">▶ Reproducir episodio</button>
+        <button id="record" class="secondary">● Grabar video</button>
+        <button id="stop" class="secondary" disabled>■ Detener y guardar</button>
+      </div>
+      <p id="status" role="status">Listo para empezar.</p>
+      <div class="vote">
+        <h2>¿Qué debería hacer Maxi?</h2>
+        <p><b>A.</b> Empezar una rutina de movimiento saludable.</p>
+        <p><b>B.</b> Ordenar su habitación y descubrir qué hay bajo la cama.</p>
+        <p class="small">La votación decide el próximo episodio.</p>
+      </div>
+    </section>
+    <section class="stage-wrap">
+      <div class="stage">
+        <canvas id="scene" width="720" height="1280" aria-label="Animación cartoon de Maxi"></canvas>
+        <div class="tag">DÍA 1 · EL MENSAJE</div>
+      </div>
+      <p class="hint">Formato 9:16 · Cartoon original dibujado en Canvas</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
